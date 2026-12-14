@@ -1,2 +1,6 @@
-# ShiGuang-Releases
-拾光清单（Android）正式版安装包与校验摘要公开分发仓库
+# 拾光清单 · 公开安装包分发仓库
+
+本仓库仅用于托管 **拾光清单（Android）** 已公开发布的正式版 APK 安装包与 `SHA-256` 校验摘要，供官网与客户端多源更新下载使用，不含应用源码。
+
+- 官方网站：<https://www.shiguangtodo.cn/>
+- 安装前可核对对应 Release 中的 `SHA256SUMS` 文件与官网更新清单。
